@@ -4,8 +4,8 @@
 This C++ console application simulates core GitHub functionalities using advanced data structures. The system implements a complete repository management platform where users can register, login, and manage their code repositories.
 
 ## 👥 Team Members
-- **22F-3881**
-- **22F-3421**
+- **Muneeb Arif 22F-3881**
+- **Abdullah Farooq 22F-3421**
 
 ## 🎯 Project Objectives
 - Understand and apply various data structures in a software project
@@ -94,17 +94,17 @@ Enter your choice: _
 ### Registration
 ```
 User Registration
-Enter username: john_doe
+Enter username: Muneeb-Arif
 Enter password: ****
-User john_doe registered successfully.
+User Muneeb-Arif registered successfully.
 ```
 
 ### Login Success
 ```
 User Login
-Enter username: john_doe
+Enter username: Muneeb-Arif
 Enter password: ****
-Login successful. Welcome, john_doe!
+Login successful. Welcome, Muneeb-Arif!
 ```
 
 ### User Dashboard (After Login)
@@ -175,7 +175,7 @@ int main() { return 0; }
 
 ### Fork Repository
 ```
-Enter username to fork repository from: alice_smith
+Enter username to fork repository from: Abdullah-Farooq
 Available public repositories:
 0: WebApp
 2: DataStructures
@@ -185,12 +185,12 @@ Repository 'DataStructures' forked successfully as 'DataStructures_forked'!
 
 ### View User Profile
 ```
-Enter username to view profile: alice_smith
+Enter username to view profile: Abdullah-Farooq
 
 ========================================
          User Profile
 ========================================
-Username: alice_smith
+Username: Abdullah-Farooq
 ========================================
 Followers: 5
 ========================================
@@ -206,17 +206,17 @@ Public Repositories:
 
 ### Add Friend
 ```
-Enter username of the friend you want to add: bob_jones
+Enter username of the friend you want to add: Ahsan-Saeed
 Friend added successfully.
 ```
 
 ### Display Friends
 ```
-Displaying Friends for john_doe:
+Displaying Friends for Muneeb-Arif:
 ------------------------------------------
-  - alice_smith
-  - bob_jones
-  - charlie_brown
+  - Abdullah-Farooq
+  - Ahsan-Saeed
+  - Ali-Chapri
 ------------------------------------------
 ```
 
@@ -254,7 +254,7 @@ Repository 'TestRepo' deleted successfully.
 
 ### Logout
 ```
-User john_doe logged out successfully.
+User Muneeb-Arif logged out successfully.
 ```
 
 ## 📁 File Structure
